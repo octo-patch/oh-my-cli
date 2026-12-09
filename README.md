@@ -1599,7 +1599,7 @@ stays inspectable even when the credential is not currently exported. Exit code:
 `0` on success, `2` on a contract/usage error.
 
 MiniMax has built-in global and China entries, defaulting to
-`MiniMax-M3.1-Flash` with `MiniMax-M3` as the other catalog choice. Declare
+`MiniMax-M3.1-Flash` with `MiniMax-M3` and `MiniMax-M4` also available. Declare
 `{ "id": "minimax" }` for `https://api.minimax.io/v1` or
 `{ "id": "minimax-cn" }` for `https://api.minimaxi.com/v1`, then export the
 credential as `MINIMAX_API_KEY`. An explicit `baseUrl`, `model`,

@@ -23,6 +23,7 @@ export const MODEL_PRICES: Record<string, ModelPrice> = {
   "gpt-4o-mini": { promptPerM: 0.15, completionPerM: 0.6 },
   "gpt-4.1": { promptPerM: 2, completionPerM: 8 },
   "gpt-4.1-mini": { promptPerM: 0.4, completionPerM: 1.6 },
+  "MiniMax-M4": { promptPerM: 0.8, completionPerM: 3.1 },
   "MiniMax-M3.1-Flash": {
     promptPerM: 0.15,
     completionPerM: 0.6,

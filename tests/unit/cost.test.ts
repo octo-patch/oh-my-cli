@@ -16,6 +16,10 @@ describe("lookupModelPrice", () => {
   });
 
   it("matches current MiniMax models and retains legacy estimates", () => {
+    expect(lookupModelPrice("MiniMax-M4")).toEqual({
+      known: true,
+      price: { promptPerM: 0.8, completionPerM: 3.1 },
+    });
     expect(lookupModelPrice("MiniMax-M3.1-Flash")).toEqual({
       known: true,
       price: { promptPerM: 0.15, completionPerM: 0.6 },

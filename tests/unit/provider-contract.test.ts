@@ -154,7 +154,7 @@ describe("built-in MiniMax provider entries", () => {
     });
     const entry = contract.entries[0];
     expect(entry.model).toBe("MiniMax-M3.1-Flash");
-    expect(entry.models).toEqual(["MiniMax-M3.1-Flash", "MiniMax-M3"]);
+    expect(entry.models).toEqual(["MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M4"]);
     expect(entry.apiKeyEnv).toBe("MINIMAX_API_KEY");
     expect(entry.capabilities).toEqual({ vision: true, tools: true, streaming: true });
 
@@ -219,7 +219,7 @@ describe("built-in MiniMax provider entries", () => {
     });
     expect(report.endpoint).toBe("api.minimax.io");
     expect(report.endpointSource).toBe("builtin");
-    expect(report.modelCatalog).toEqual(["MiniMax-M3.1-Flash", "MiniMax-M3"]);
+    expect(report.modelCatalog).toEqual(["MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M4"]);
   });
 });
 

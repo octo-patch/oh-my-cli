@@ -23,6 +23,7 @@ const fetchMock = vi.hoisted(() => {
 
 const cases = ["minimax", "minimax-cn"].flatMap((id) => [
   { id, model: undefined, expectedModel: "MiniMax-M3.1-Flash", baseUrl: undefined },
+  { id, model: "MiniMax-M4", expectedModel: "MiniMax-M4", baseUrl: undefined },
   { id, model: "MiniMax-M3", expectedModel: "MiniMax-M3", baseUrl: undefined },
   { id, model: "MiniMax-M2.7", expectedModel: "MiniMax-M2.7", baseUrl: undefined },
   { id, model: "custom-model", expectedModel: "custom-model", baseUrl: "https://custom.example/v1" },
